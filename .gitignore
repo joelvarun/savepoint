@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+# Generated artifacts are committed on purpose (docs/before_after.png,
+# docs/metrics.json) so the README renders without a local run.

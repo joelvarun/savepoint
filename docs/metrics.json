@@ -1,0 +1,43 @@
+{
+  "scenario": {
+    "target_days": 15.0,
+    "mtbf_hours": 4.0,
+    "restart_s": 600.0,
+    "sync_ckpt_s": 120.0,
+    "async_snapshot_s": 3.0,
+    "async_flush_s": 120.0,
+    "naive_interval_s": 1800.0,
+    "trials": 400
+  },
+  "policies": {
+    "naive_sync": {
+      "goodput": 0.841368658468522,
+      "goodput_std": 0.009431176339838825,
+      "wasted": 0.15863134153147795,
+      "failures_mean": 102.7075,
+      "interval_used_s": 1800.0
+    },
+    "daly_sync": {
+      "goodput": 0.8403805599345218,
+      "goodput_std": 0.009455098274154618,
+      "wasted": 0.15961944006547824,
+      "failures_mean": 102.845,
+      "interval_used_s": 1859.0320061795605
+    },
+    "savepoint": {
+      "goodput": 0.9324155606584174,
+      "goodput_std": 0.00567439164729862,
+      "wasted": 0.06758443934158265,
+      "failures_mean": 92.55,
+      "interval_used_s": 284.9736519355367
+    }
+  },
+  "headline": {
+    "baseline_goodput": 0.841368658468522,
+    "savepoint_goodput": 0.9324155606584174,
+    "baseline_wasted": 0.15863134153147795,
+    "savepoint_wasted": 0.06758443934158265,
+    "wasted_reduction_factor": 2.347157764078349,
+    "goodput_gain_points": 9.10469021898953
+  }
+}
